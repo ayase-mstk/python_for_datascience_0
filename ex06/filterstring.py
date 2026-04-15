@@ -1,8 +1,9 @@
 import sys
 from ft_filter import ft_filter
 
+
 def main(text: str, n: int):
-    print(ft_filter(lambda x: len(x) >= n, text.split())) 
+    print(ft_filter(lambda x: len(x) >= n, text.split()))
 
 
 if __name__ == "__main__":
